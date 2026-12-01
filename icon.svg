@@ -1,20 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
   <defs>
-    <!-- One gradient over the whole lane height, so each bar shows the colours of its own level. -->
-    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="0" y1="416" x2="0" y2="96">
-      <stop offset="0" stop-color="#1f9d4c"/><stop offset=".45" stop-color="#7fca3d"/>
-      <stop offset=".7" stop-color="#e9d53a"/><stop offset=".88" stop-color="#f39a2b"/><stop offset="1" stop-color="#ec4a2f"/>
+    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="0" y1="430" x2="0" y2="110">
+      <stop offset="0" stop-color="#1f9d4c"/><stop offset=".5" stop-color="#7fca3d"/>
+      <stop offset=".75" stop-color="#e9d53a"/><stop offset=".9" stop-color="#f39a2b"/><stop offset="1" stop-color="#ec4a2f"/>
     </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2026"/><stop offset="1" stop-color="#15161a"/></linearGradient>
   </defs>
-  <rect width="512" height="512" rx="104" fill="#141416"/>
-  <rect x="24" y="24" width="464" height="464" rx="86" fill="#1c1c21" stroke="#2e2e35" stroke-width="4"/>
-  <rect x="86" y="96" width="78" height="320" rx="10" fill="#0b0b0d"/>
-  <rect x="217" y="96" width="78" height="320" rx="10" fill="#0b0b0d"/>
-  <rect x="348" y="96" width="78" height="320" rx="10" fill="#0b0b0d"/>
-  <path d="M86 236h78v170a10 10 0 0 1-10 10h-58a10 10 0 0 1-10-10z" fill="url(#m)"/>
-  <path d="M217 132h78v274a10 10 0 0 1-10 10h-58a10 10 0 0 1-10-10z" fill="url(#m)"/>
-  <path d="M348 286h78v120a10 10 0 0 1-10 10h-58a10 10 0 0 1-10-10z" fill="url(#m)"/>
-  <rect x="72" y="196" width="106" height="12" rx="5" fill="#ffffff"/>
-  <rect x="203" y="156" width="106" height="12" rx="5" fill="#ffffff"/>
-  <rect x="334" y="226" width="106" height="12" rx="5" fill="#ffffff"/>
+  <rect width="512" height="512" rx="104" fill="#111114"/>
+  <rect x="22" y="22" width="468" height="468" rx="88" fill="url(#bg)" stroke="#2e2f37" stroke-width="4"/>
+  <!-- three narrow strips -->
+  <g>
+    <rect x="62" y="96" width="40" height="334" rx="8" fill="#0b0b0d"/>
+    <rect x="114" y="96" width="40" height="334" rx="8" fill="#0b0b0d"/>
+    <rect x="166" y="96" width="40" height="334" rx="8" fill="#0b0b0d"/>
+    <path d="M62 250h40v172a8 8 0 0 1-8 8H70a8 8 0 0 1-8-8z" fill="url(#m)"/>
+    <path d="M114 160h40v262a8 8 0 0 1-8 8h-24a8 8 0 0 1-8-8z" fill="url(#m)"/>
+    <path d="M166 300h40v122a8 8 0 0 1-8 8h-24a8 8 0 0 1-8-8z" fill="url(#m)"/>
+    <rect x="54" y="212" width="56" height="11" rx="5" fill="#fff"/>
+    <rect x="106" y="178" width="56" height="11" rx="5" fill="#fff"/>
+    <rect x="158" y="246" width="56" height="11" rx="5" fill="#fff"/>
+  </g>
+  <!-- the panel: EQ curve with coloured bands, GR bar -->
+  <rect x="228" y="96" width="232" height="334" rx="22" fill="#0e0f12" stroke="#2a2b32" stroke-width="3"/>
+  <line x1="246" y1="210" x2="442" y2="210" stroke="#ffffff" stroke-opacity=".14" stroke-width="3"/>
+  <path d="M246 196 C 272 190, 286 186, 298 210 S 318 262, 336 262 S 360 214, 372 210 S 394 150, 410 150 S 432 196, 442 200" fill="none" stroke="#f4f4f6" stroke-width="9" stroke-linecap="round"/>
+  <path d="M298 210 S 318 262, 336 262 S 356 214, 372 210 Z" fill="#ff9f43" fill-opacity=".28"/>
+  <path d="M372 210 S 394 150, 410 150 S 432 196, 442 205 L442 210 Z" fill="#4dabf7" fill-opacity=".28"/>
+  <circle cx="262" cy="192" r="15" fill="#ff6b6b" stroke="#0e0f12" stroke-width="5"/>
+  <circle cx="336" cy="262" r="15" fill="#ffa94d" stroke="#0e0f12" stroke-width="5"/>
+  <circle cx="410" cy="150" r="15" fill="#4dabf7" stroke="#0e0f12" stroke-width="5"/>
+  <!-- knobs -->
+  <g fill="none" stroke-width="9" stroke-linecap="round">
+    <circle cx="276" cy="340" r="24" stroke="#25262d"/><path d="M259 357 A24 24 0 1 1 296 326" stroke="#4dabf7"/>
+    <circle cx="344" cy="340" r="24" stroke="#25262d"/><path d="M327 357 A24 24 0 0 1 344 316" stroke="#4dabf7"/>
+    <circle cx="412" cy="340" r="24" stroke="#25262d"/><path d="M395 357 A24 24 0 0 1 434 330" stroke="#4dabf7"/>
+  </g>
+  <rect x="252" y="392" width="184" height="14" rx="7" fill="#25262d"/>
+  <rect x="352" y="392" width="84" height="14" rx="7" fill="#ff9a3d"/>
 </svg>

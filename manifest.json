@@ -1,25 +1,26 @@
 {
-    "package_name": "Compact Mixer",
-    "id": "com.fedetrillo.compact_mixer",
-    "title": "Compact Mixer",
-    "name": "Compact Mixer",
-    "version": "1.2.3",
-    "manufacturer": "Fede Trillo",
-    "contact": "fedetrillo@gmail.com",
-    "description": "Mix 80+ channels without scrolling. A narrow floating mixer where every fader is also its meter; the selected channel opens wide with inserts, EQ curve and sends, and filters by name, kind or colour find any channel in a second. Snapshots, fader groups and a transport bar. Getting-started guide, 7 languages.",
-    "categories": [
-        "Mixing & Mastering"
-    ],
-    "icon": "icon.png",
-    "sdk_version": "3.1.2",
-    "min_luna_version": "3.1.2",
-    "engines": [
-        "luna"
-    ],
-    "html": "index.html",
-    "target": "window",
-    "floating": true,
-    "show_with_session": true,
-    "width": 900,
-    "height": 420
+  "package_name": "Compact Mixer",
+  "id": "com.fedetrillo.compact_mixer",
+  "title": "Compact Mixer",
+  "name": "Compact Mixer",
+  "version": "1.5.0",
+  "manufacturer": "Fede Trillo",
+  "contact": "fedetrillo@gmail.com",
+  "description": "Mix 80+ channels without scrolling. A narrow floating mixer where every fader is also its meter. Open any channel in a side panel with its EQ curve read from your plugins (drag the coloured points), inserts coloured by kind with their main knobs, gain reduction and output level. Group and colour tracks by name, snapshots, fader groups, Cue Mixes access and a transport bar. Getting-started guide, 7 languages.",
+  "categories": [
+    "Mixing & Mastering"
+  ],
+  "icon": "icon.png",
+  "sdk_version": "3.1.2",
+  "min_luna_version": "3.1.2",
+  "engines": [
+    "luna"
+  ],
+  "html": "index.html",
+  "target": "window",
+  "floating": true,
+  "show_with_session": true,
+  "width": 900,
+  "height": 420,
+  "unload_on_close": true
 }

@@ -1,10 +1,40 @@
 # Changelog
 
+
+## 1.5.0 — 2026-12-01
+
+### Channel panel
+- **Optional panel on the right:** open a wide channel's panel button to dock it on the right with its EQ, inserts, sends and pan; close it with ×. Closed, the selected channel opens wide in place, as before.
+- **Back to narrow with one click:** click anywhere outside the channels (or press Esc) and no channel stays selected.
+- **Main output** opens like any channel (click its name), with its inserts, EQ, knobs, gain reduction and OUT meter. It can sit left or right (Look menu).
+
+### EQ curves from your plugins
+- The curve is read automatically from real EQs and channel strips: Manley Massive Passive, API Vision (the 550 or 560 in use), Millennia NSEQ-2, LA-6176, Pultecs, MEQ-5, Century, LUNA Channel, MEqualizer, Sonnox Claro, FabFilter-style "Band N" EQs and more. Nothing to map by hand.
+- **Coloured points, Pro-Q style:** each band has its colour and its own wash under a white sum curve, with dB and Hz scales. Drag a point to change it; right-click it for its type, on/off or 0 dB.
+- **Band cards** under the curve, all in one row: frequency on top, gain and Q below. Click a value and type it (2.5k, -3, 0.7).
+- An EQ switched off inside its plugin shows a flat grey curve.
+
+### Inserts, knobs and dynamics
+- **Colour by kind:** EQ green, dynamics blue, modulation purple, reverb red, delay yellow, saturation orange, on the tiles, their sections and the knob rings.
+- **Knobs on their own:** each plugin shows its useful controls (threshold, ratio, attack, release, make-up, mix; decay and pre-delay on a reverb; drive and tone on a saturator) and follows the plugin and the model in use (1176 / LA2A, 550 / 560). Right-click → Choose knobs… to change them. An EQ with a curve shows no knobs unless you ask.
+- **LED and ≡** on each tile: the LED shows on or bypassed, read from the plugin itself; ≡ shows or hides its controls below.
+- **Gain reduction:** every compressor shows an estimated GR meter (a guide: LUNA does not report it); with threshold and ratio it is also drawn as a curve. A compressor switched off inside its plugin shows "GR off".
+- **OUT meter** under the inserts: the level leaving the plugins, with a held peak that turns red from 0 dBFS.
+- **Reorder inserts** by dragging tiles in the panel, matching the wide strip and LUNA.
+
+### Session tools
+- **By name:** group the faders and colour the tracks by their names (drums, bass, guitars, keys, vocals, FX). Offered once in a session with no groups, and always from the button.
+- **Cues** button: opens and closes Cue Mixes, the headphone mixes of the session.
+- Narrower strips with vertical names; folder strips with the fold button on its own row.
+- New icon. The quick guide has a new step about inserts, EQ and dynamics.
+
+### Under the hood
+- When LUNA closes the window or quits, the Add On closes its connection and unloads, giving LUNA its memory back.
+- Solid accent colours, without gradients; the guide's buttons fit in every language.
+
 ## 1.2.3 — 2026-11-26
 
 - **Fixed on Windows:** LUNA on Windows sizes the page to the window's outer size, title bar and frame included, so the bottom 39 px and the right 16 px were hidden. The page now leaves that space out on Windows, so everything at the bottom and right edges shows in full.
-  the part you can see, so the controls at the bottom were hidden. The page now fits itself to
-  the window size LUNA reports; nothing changes where the two match.
 - **Report:** Alt-click on the version copies a report and says so in the status bar.
 - **Report copy:** Alt-click on the version now always says in the status bar that the report was copied. Where the system clipboard is blocked (seen on some Windows set-ups) it uses a fallback, and if that fails too it shows the report selected so you can copy it by hand.
 
