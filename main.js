@@ -2110,7 +2110,7 @@
   // ---- Name and version ----------------------------------------------------------------------
   // Written here (a test checks it matches manifest.json). Updates come through LUNA's own Add On
   // marketplace notice, so the page asks no server.
-  const VERSION = '1.5.0';
+  const VERSION = '1.5.1';
   const showVersion = () => { $('appver').textContent = `v${VERSION}`; };
   // Alt-click on the version copies a report to send when something looks wrong.
   const errors = [];

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.1 — 2026-12-05
+
+- Built on LUNA Builder SDK 3.1.2 Update 2: steadier connection to LUNA and its windows.
+- New description in Universe.
 
 ## 1.5.0 — 2026-12-01
 

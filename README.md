@@ -1,6 +1,6 @@
 # Compact Mixer for LUNA
 
-Mix 80+ channels without scrolling. A narrow floating mixer where every fader is also its meter.
+Your whole session on one screen, and a console feel inside LUNA. Every fader is its own meter.
 Open any channel in a side panel with its EQ curve read straight from your plugins, its inserts
 coloured by kind with their main knobs, gain reduction and output level. Group and colour tracks
 by name in one click, recall mix snapshots, and reach Cue Mixes from the toolbar.
@@ -107,8 +107,8 @@ choose **Add Ons > Windows > Compact Mixer**.
 
 ## En español
 
-Un mezclador estrecho para sesiones grandes de LUNA, en una ventana flotante: más de 80 pistas
-en una pantalla. Cada carril es fader y medidor a la vez, en la escala de audio de LUNA. Abre
+Toda tu sesión en una pantalla, con sensación de consola dentro de LUNA, en una ventana flotante.
+Cada carril es fader y medidor a la vez, en la escala de audio de LUNA. Abre
 cualquier canal en un panel lateral con la curva de EQ leída de tus plugins (arrastra los puntos
 de colores o escribe los valores), los insertos coloreados por tipo con sus knobs principales,
 reducción de ganancia estimada y nivel de salida. Agrupa y colorea pistas por nombre, guarda

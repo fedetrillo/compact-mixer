@@ -3,10 +3,10 @@
   "id": "com.fedetrillo.compact_mixer",
   "title": "Compact Mixer",
   "name": "Compact Mixer",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "manufacturer": "Fede Trillo",
   "contact": "fedetrillo@gmail.com",
-  "description": "Mix 80+ channels without scrolling. A narrow floating mixer where every fader is also its meter. Open any channel in a side panel with its EQ curve read from your plugins (drag the coloured points), inserts coloured by kind with their main knobs, gain reduction and output level. Group and colour tracks by name, snapshots, fader groups, Cue Mixes access and a transport bar. Getting-started guide, 7 languages.",
+  "description": "Your whole session on one screen, and a console feel inside LUNA. Every fader is its own meter; click a channel and it opens with the EQ curve read live from your plugins (drag the points), inserts coloured by kind with their main knobs, gain reduction and output level. Group and colour tracks by name in one click, recall mix snapshots, open Cue Mixes and run the transport from the same window. 7 languages.",
   "categories": [
     "Mixing & Mastering"
   ],
