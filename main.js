@@ -1518,7 +1518,8 @@
     if (sl.pluginPower) bindings.on(sl.pluginPower, fn);
     const c = bypassCtl(sl); if (c) { bindings.on(c.real, fn); bindings.on(c.display, fn); }
   };
-  const toggleIn = (sl) => sl.setIn(!isIn(sl));
+  // setBypassed (SDK 3.1.3) also bypasses plugins with no IN/OUT (Apple AUs) by their power; setIn rejects there.
+  const toggleIn = (sl) => (sl.setBypassed ? sl.setBypassed(isIn(sl)) : sl.setIn(!isIn(sl)));
 
   // What a plugin is, in a word, for the second line of its tile (the LED says on or bypassed).
   const KIND_LABEL = { eq: 'EQ', comp: 'Comp', reverb: 'Reverb', delay: 'Delay', sat: 'Drive', mod: 'Mod', other: '' };
