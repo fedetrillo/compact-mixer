@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **LUNA Builder SDK 3.1.3:** `vendor/luna.global.js` is now the 3.1.3 build (was 3.1.2). The manifest drops the unused `engines` field.
+- **Bypass for every plugin:** the power button on a plugin tile now also bypasses plugins that have no IN/OUT of their own (some Apple AUs), by turning their power off. With SDK 3.1.3 the old call refuses those plugins.
+
 ## 1.5.1 — 2026-12-05
 
 - Built on LUNA Builder SDK 3.1.2 Update 2: steadier connection to LUNA and its windows.
